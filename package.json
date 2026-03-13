@@ -1,0 +1,15 @@
+{
+  "name": "photos-agent",
+  "version": "0.1.0",
+  "description": "Alt+A screenshot translate / code analysis desktop agent",
+  "main": "app/main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "check": "node --check app/main.js && node --check app/config.js && node --check app/server.js && node --check app/preload.js && node --check app/providers/index.js && node --check app/providers/openai-compatible.js && node --check app/providers/anthropic.js && node --check app/providers/gemini.js"
+  },
+  "devDependencies": {
+    "electron": "^41.0.2"
+  }
+}

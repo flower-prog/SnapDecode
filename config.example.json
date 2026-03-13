@@ -1,0 +1,86 @@
+{
+  "app": {
+    "name": "Photos Agent"
+  },
+  "shortcuts": {
+    "capture": "Alt+O"
+  },
+  "features": {
+    "translate": true,
+    "code": true,
+    "apiServer": true,
+    "autoCopyResult": false,
+    "showResultWindow": true
+  },
+  "behavior": {
+    "defaultMode": "translate",
+    "language": "zh-CN",
+    "temperature": 0.2,
+    "maxTokens": 1200
+  },
+  "api": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 38951,
+    "cors": true
+  },
+  "providers": {
+    "current": "relay-openai",
+    "fallback": [
+      "gemini"
+    ],
+    "relay-openai": {
+      "enabled": true,
+      "type": "openai-compatible",
+      "baseUrl": "https://your-relay.example.com/v1",
+      "apiKey": "YOUR_RELAY_API_KEY",
+      "model": "gpt-4.1-mini",
+      "imageDetail": "auto",
+      "headers": {}
+    },
+    "openai": {
+      "enabled": false,
+      "type": "openai-compatible",
+      "baseUrl": "https://api.openai.com/v1",
+      "apiKey": "",
+      "model": "gpt-4.1-mini",
+      "imageDetail": "auto",
+      "headers": {}
+    },
+    "openrouter": {
+      "enabled": false,
+      "type": "openai-compatible",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "apiKey": "",
+      "model": "openai/gpt-4.1-mini",
+      "imageDetail": "auto",
+      "headers": {
+        "HTTP-Referer": "http://127.0.0.1:38951",
+        "X-Title": "Photos Agent"
+      }
+    },
+    "anthropic": {
+      "enabled": false,
+      "type": "anthropic",
+      "baseUrl": "https://api.anthropic.com",
+      "apiKey": "",
+      "model": "claude-3-7-sonnet-latest",
+      "anthropicVersion": "2023-06-01",
+      "headers": {}
+    },
+    "gemini": {
+      "enabled": false,
+      "type": "gemini",
+      "baseUrl": "https://generativelanguage.googleapis.com",
+      "apiKey": "",
+      "model": "gemini-2.0-flash",
+      "headers": {}
+    }
+  },
+  "prompts": {
+    "translateSystem": "你是截图翻译助手。先忠实识别截图文本，再给出自然、简洁、准确的中文翻译；必要时补一句术语说明。",
+    "translateUser": "请识别并翻译这张截图中的文字。如果混有界面元素，请只提取用户真正关心的文本，并给出简洁中文结果。",
+    "codeSystem": "你是代码截图分析助手。请尽量准确识别截图中的代码，再解释其用途、关键逻辑、潜在问题和可改进点。",
+    "codeUser": "请解析这张代码截图，输出：1) 尽可能还原的代码；2) 语言/框架；3) 代码作用；4) 潜在问题；5) 建议。"
+  }
+}

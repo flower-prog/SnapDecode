@@ -1,0 +1,79 @@
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Microsoft YaHei", system-ui, sans-serif;
+  cursor: crosshair;
+}
+
+#root {
+  position: relative;
+  user-select: none;
+}
+
+#screenshot,
+#dim {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#screenshot {
+  object-fit: fill;
+}
+
+#dim {
+  background: rgba(0, 0, 0, 0.38);
+}
+
+#selection {
+  position: absolute;
+  border: 2px solid #30d158;
+  box-shadow: 0 0 0 99999px rgba(0, 0, 0, 0.25);
+  display: none;
+}
+
+#toolbar {
+  position: absolute;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: rgba(24, 24, 28, 0.95);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+#toolbar.hidden {
+  display: none;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  background: #1677ff;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #4b5563;
+}
+
+#hint {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  padding: 8px 12px;
+  background: rgba(24, 24, 28, 0.8);
+  color: #fff;
+  border-radius: 999px;
+  font-size: 12px;
+  letter-spacing: 0.2px;
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Result</title>
+    <link rel="stylesheet" href="./result.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <div>
+          <h1 id="title">Photos Agent</h1>
+          <p id="meta">等待结果…</p>
+        </div>
+        <div class="actions">
+          <button id="copyBtn">复制</button>
+          <button id="retryBtn">重试</button>
+          <button id="closeBtn" class="secondary">关闭</button>
+        </div>
+      </header>
+      <main>
+        <div class="previewWrap">
+          <img id="preview" alt="capture preview" />
+        </div>
+        <pre id="content">处理中…</pre>
+      </main>
+    </div>
+    <script src="./result.js"></script>
+  </body>
+</html>

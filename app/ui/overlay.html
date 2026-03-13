@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Capture Overlay</title>
+    <link rel="stylesheet" href="./overlay.css" />
+  </head>
+  <body>
+    <div id="root">
+      <img id="screenshot" alt="screenshot" />
+      <div id="dim"></div>
+      <div id="selection"></div>
+      <div id="toolbar" class="hidden">
+        <button id="translateBtn">翻译</button>
+        <button id="codeBtn">代码解析</button>
+        <button id="cancelBtn" class="secondary">取消</button>
+      </div>
+      <div id="hint">拖拽选择区域 · Enter 确认默认动作 · Esc 取消</div>
+    </div>
+    <script src="./overlay.js"></script>
+  </body>
+</html>
