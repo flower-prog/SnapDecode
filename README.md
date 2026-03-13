@@ -1,4 +1,4 @@
-# Photos Agent
+# SnapDecode
 
 一个类似“微信 Alt+O 截屏翻译”的桌面小工具，但做成了 **可切换两种模式**：
 

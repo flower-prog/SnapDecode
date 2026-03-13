@@ -1,7 +1,7 @@
 {
-  "name": "photos-agent",
+  "name": "snapdecode",
   "version": "0.1.0",
-  "description": "Alt+A screenshot translate / code analysis desktop agent",
+  "description": "Screenshot translate and code analysis desktop agent",
   "main": "app/main.js",
   "type": "commonjs",
   "scripts": {
